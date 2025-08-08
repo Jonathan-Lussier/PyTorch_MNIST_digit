@@ -1,0 +1,23 @@
+#basics:
+
+#number and math manipulation
+numpy
+
+# this one makes pictures 
+matplotlib
+
+# config
+omegaconf
+
+jupyterlab
+
+#Pytorch
+--find-links https://download.pytorch.org/whl/cu128
+torch == 2.7.1
+torchvision == 0.22.1
+torchaudio == 2.7.1
+
+# also download and unzip the MNIST digit database into MNIST/
+#it should be four files
+# should be able to find it here:
+# https://git-disl.github.io/GTDLBench/datasets/mnist_datasets/
